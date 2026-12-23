@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Testing cache
+.pytest_cache/
+
+# Private notes
+notes.json
+
+# Secrets and environment variables
+.env
+.env.*
+
+# macOS files
+.DS_Store
